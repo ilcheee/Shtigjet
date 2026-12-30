@@ -1,0 +1,24 @@
+{
+  "name": "shtigjet-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "consumer": "node src/consumer.js",
+    "etl": "node etl/run.js",
+    "train": "node ml/train.js",
+    "benchmark": "node scripts/benchmark.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "kafkajs": "^2.2.4",
+    "pg": "^8.23.1"
+  }
+}
